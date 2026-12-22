@@ -659,14 +659,17 @@ function EnquiryForm({ fields, notes, formId }) {
 
   function submit(event) {
     event.preventDefault();
-    const message = fields
-      .map((field) => `${field.label}: ${values[field.label] || ""}`)
-      .join("\n");
+    const message = [
+      "New Contact Enquiry — CodersArth Technologies.",
+      "",
+      ...fields.map((field) => `${field.label}: ${values[field.label] || ""}`),
+    ].join("\n");
     window.open(
       `https://wa.me/918081924217?text=${encodeURIComponent(message)}`,
       "_blank",
       "noopener,noreferrer",
     );
+    setValues({});
   }
 
   return (
