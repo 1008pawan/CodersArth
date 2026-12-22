@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <script>
+      (() => {
+        try {
+          const savedTheme = localStorage.getItem("codersarth-theme");
+          const theme = savedTheme === "light" || savedTheme === "dark"
+            ? savedTheme
+            : "dark";
+          document.documentElement.classList.toggle("light", theme === "light");
+          document.documentElement.style.colorScheme = theme;
+        } catch (_) {}
+      })();
+    </script>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CodersArth Technologies — Build. Grow. Scale</title>
+    <meta
+      name="description"
+      content="Web Development, Digital Marketing, App Development, Custom CRM solutions and Free Consulting by CodersArth Technologies."
+    />
+    <meta name="author" content="CodersArth Technologies" />
+    <meta property="og:title" content="CodersArth Technologies" />
+    <meta
+      property="og:description"
+      content="Web Development, Digital Marketing, App Development, Custom CRM solutions and Free Consulting by CodersArth Technologies."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="/favicon.png" type="image/png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@500;600;700;800&display=swap"
+    />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
